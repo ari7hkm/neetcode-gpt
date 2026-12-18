@@ -17,6 +17,6 @@ class Solution:
         pre_activation = np.dot(x, w) + b
 
         if activation == "sigmoid":
-            return np.round(1 / (1 + np.exp(-pre_activation)), 5)
-        else:
-            return np.round(np.maximum(0, pre_activation), 5)
+            return round(1 / (1 + np.exp(-pre_activation)), 5)
+        
+        return round(max(0.0, pre_activation), 5)
